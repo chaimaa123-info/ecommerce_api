@@ -161,7 +161,7 @@ docker-compose up --build
 
 **1. Create the PostgreSQL database**
 ```sql
-CREATE DATABASE ecommercedb;
+CREATE DATABASE ecommerce_api;
 ```
 
 **2. Configure `application.properties`**
@@ -388,7 +388,7 @@ The project is fully containerized with Docker Compose.
 
 ```yaml
 services:
-  postgres:    # PostgreSQL 15 database
+  postgres:    # PostgreSQL 16 database
   app:         # Spring Boot application
 ```
 
@@ -415,7 +415,7 @@ docker-compose down -v
 
 | Variable | Default | Description |
 |---|---|---|
-| `SPRING_DATASOURCE_URL` | `jdbc:postgresql://postgres:5432/ecommercedb` | Database URL |
+| `SPRING_DATASOURCE_URL` | `jdbc:postgresql://postgres:5432/ecommerce_api` | Database URL |
 | `SPRING_DATASOURCE_USERNAME` | `postgres` | Database user |
 | `SPRING_DATASOURCE_PASSWORD` | `postgres` | Database password |
 | `SPRING_PROFILES_ACTIVE` | `docker` | Active profile |
@@ -483,11 +483,8 @@ order_items
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/chaimaa123-info)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/Chaimaa Hajib)
+- GitHub: [@chaimaa123-info](https://github.com/chaimaa123-info)
+- LinkedIn: [Chaimaa Hajib](https://linkedin.com/in/ChaimaaHajib)
 
 ---
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
